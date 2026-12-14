@@ -1,38 +1,56 @@
+<div align="center">
+
 # Davi Gabriel
 
-### Desenvolvedor Full Stack | SaaS | IA & Automação
+### Desenvolvedor Full Stack · SaaS · IA & Automação
 
-Desenvolvo aplicações web e produtos digitais com foco em soluções práticas para negócios.
+Construindo aplicações web, produtos digitais e soluções que resolvem problemas reais.
 
-Meu interesse está no desenvolvimento de plataformas SaaS, sistemas de gestão, integrações e automações, sempre buscando unir funcionalidade, tecnologia e boa experiência de uso.
+[![GitHub](https://img.shields.io/badge/GitHub-davigabriel--d3v-181717?style=for-the-badge&logo=github)](https://github.com/davigabriel-d3v)
+
+</div>
 
 ---
 
-### Foco
+## 👨‍💻 Sobre mim
 
-- Desenvolvimento Web Full Stack
-- Plataformas SaaS e produtos digitais
-- Inteligência Artificial e automação
-- Sistemas de gestão e ferramentas para negócios
-- APIs, integrações e bancos de dados
+Tenho interesse em transformar ideias em produtos digitais funcionais, com foco em desenvolvimento web, plataformas SaaS, sistemas de gestão, integrações e automação de processos.
 
-### Tecnologias
+Gosto de unir tecnologia, organização e experiência do usuário para criar soluções úteis para pessoas e negócios.
 
-HTML · CSS · JavaScript · TypeScript · Python · PHP · Java · SQL
+## 🧰 Tecnologias
 
-### Projetos
+### Linguagens e desenvolvimento
 
-| Projeto | Sobre |
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,java,mysql&perline=8" alt="HTML, CSS, JavaScript, TypeScript, Python, PHP, Java e MySQL" />
+</p>
+
+### Ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="Git, GitHub e Visual Studio Code" />
+</p>
+
+## 🚀 Projetos em destaque
+
+| Projeto | Descrição |
 |---|---|
-| [DHZ.D3V](https://github.com/davigabriel-d3v/dhz.d3v) | Projeto de gestão de projetos, clientes, tarefas e entregas. |
-| [DHZ Business Hub](https://github.com/davigabriel-d3v/dhz-business-hub) | Projeto SaaS para presença digital e gestão de negócios. |
-| [DHZ Radio Studio](https://github.com/davigabriel-d3v/dhz-radio-studio) | Plataforma em desenvolvimento para gestão de rádios online. |
-| [Dev Skills Showcase](https://github.com/davigabriel-d3v/dev-skills-showcase) | Estudos e demonstrações de tecnologias. |
+| [DHZ.D3V](https://github.com/davigabriel-d3v/dhz.d3v) | Sistema de gestão de projetos, clientes, tarefas e entregas. |
+| [DHZ Business Hub](https://github.com/davigabriel-d3v/dhz-business-hub) | Projeto SaaS voltado à presença digital e gestão de negócios. |
+| [DHZ Radio Studio](https://github.com/davigabriel-d3v/dhz-radio-studio) | Plataforma em desenvolvimento para gestão e operação de rádios online. |
+| [Dev Skills Showcase](https://github.com/davigabriel-d3v/dev-skills-showcase) | Repositório de estudos e demonstrações de tecnologias. |
+
+## 🎯 Objetivo
+
+Evoluir continuamente como desenvolvedor e criar soluções digitais que tenham utilidade, qualidade e impacto.
 
 ---
 
-### Objetivo
+<div align="center">
 
-Transformar ideias em soluções digitais úteis, evoluindo continuamente como desenvolvedor.
+**Vamos construir algo incrível.**
 
-[GitHub](https://github.com/davigabriel-d3v)
+[![Visitar GitHub](https://img.shields.io/badge/Meu_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/davigabriel-d3v)
+
+</div>
