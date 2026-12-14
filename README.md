@@ -34,7 +34,7 @@ Mais do que colocar páginas no ar, meu objetivo é criar experiências digitais
 
 ## 🎯 Objetivo
 
-Evoluir como desenvolvedor e transformar ideias em soluções digitais úteis, consistentes e bem construídas.
+Desenvolver produtos digitais completos que unam tecnologia, desempenho e uma experiência de usuário intuitiva. Busco transformar desafios reais em soluções funcionais e bem estruturadas, contribuindo para resultados concretos por meio de desenvolvimento Full Stack e processos ágeis.
 
 ---
 
