@@ -14,9 +14,9 @@ Desenvolvimento de aplicações web, produtos digitais e soluções para negóci
 
 ## 👨‍💻 Sobre mim
 
-Tenho interesse em transformar ideias em produtos digitais funcionais, com foco em desenvolvimento Full Stack, plataformas SaaS, sistemas de gestão, integrações e automação de processos.
+Desenvolvedor Full Stack focado em transformar ideias em produtos digitais completos, rápidos e centrados na experiência do usuário.
 
-Busco evoluir continuamente, explorando linguagens, frameworks e ferramentas para construir soluções úteis, organizadas e com boa experiência de uso.
+Mais do que colocar páginas no ar, meu objetivo é criar experiências digitais que engajam, resolvem problemas reais e geram resultado para o cliente. Utilizo desenvolvimento Full Stack aliado a processos modernos e ágeis para acelerar entregas sem abrir mão de qualidade visual, usabilidade e funcionalidade de ponta a ponta.
 
 ## 🔄 Tecnologias em movimento
 
