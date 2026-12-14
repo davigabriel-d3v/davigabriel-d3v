@@ -2,38 +2,37 @@
 
 ### Desenvolvedor Full Stack | SaaS | IA & Automação
 
-Desenvolvo produtos digitais, aplicações web e soluções inteligentes com foco em resolver problemas reais de negócios.
+Desenvolvo aplicações web e produtos digitais com foco em soluções práticas para negócios.
 
-Tenho interesse em construir plataformas SaaS, sistemas de gestão, integrações e automações, unindo tecnologia, funcionalidade e experiência do usuário.
+Meu interesse está no desenvolvimento de plataformas SaaS, sistemas de gestão, integrações e automações, sempre buscando unir funcionalidade, tecnologia e boa experiência de uso.
 
 ---
 
-### Áreas de atuação e interesse
+### Foco
 
 - Desenvolvimento Web Full Stack
 - Plataformas SaaS e produtos digitais
-- Inteligência Artificial e automação de processos
+- Inteligência Artificial e automação
 - Sistemas de gestão e ferramentas para negócios
 - APIs, integrações e bancos de dados
 
 ### Tecnologias
 
-**HTML · CSS · JavaScript · TypeScript · Python · PHP · Java · SQL**
+HTML · CSS · JavaScript · TypeScript · Python · PHP · Java · SQL
 
-### Projetos em destaque
+### Projetos
 
-| Projeto | Descrição |
+| Projeto | Sobre |
 |---|---|
-| [DHZ.D3V](https://github.com/davigabriel-d3v/dhz.d3v) | Plataforma de gestão de projetos, clientes, tarefas e entregas. |
-| [DHZ Business Hub](https://github.com/davigabriel-d3v/dhz-business-hub) | Projeto SaaS voltado à presença digital e gestão de negócios. |
-| [DHZ Radio Studio](https://github.com/davigabriel-d3v/dhz-radio-studio) | Conceito de plataforma para gestão e operação de rádios online. |
-| [Dev Skills Showcase](https://github.com/davigabriel-d3v/dev-skills-showcase) | Repositório de estudos e demonstrações de tecnologias. |
-| **NOVELA IA PRO** | Projeto de IA em desenvolvimento. |
+| [DHZ.D3V](https://github.com/davigabriel-d3v/dhz.d3v) | Projeto de gestão de projetos, clientes, tarefas e entregas. |
+| [DHZ Business Hub](https://github.com/davigabriel-d3v/dhz-business-hub) | Projeto SaaS para presença digital e gestão de negócios. |
+| [DHZ Radio Studio](https://github.com/davigabriel-d3v/dhz-radio-studio) | Plataforma em desenvolvimento para gestão de rádios online. |
+| [Dev Skills Showcase](https://github.com/davigabriel-d3v/dev-skills-showcase) | Estudos e demonstrações de tecnologias. |
 
 ---
 
 ### Objetivo
 
-Criar soluções digitais úteis, evoluir continuamente como desenvolvedor e transformar ideias em produtos funcionais.
+Transformar ideias em soluções digitais úteis, evoluindo continuamente como desenvolvedor.
 
 [GitHub](https://github.com/davigabriel-d3v)
