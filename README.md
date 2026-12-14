@@ -32,15 +32,6 @@ Mais do que colocar páginas no ar, meu objetivo é criar experiências digitais
 
 <sub>As tecnologias e ferramentas exibidas representam meu ecossistema de interesse, estudos e desenvolvimento — não uma declaração de domínio avançado em todas elas.</sub>
 
-## 🚀 Projetos em destaque
-
-| Projeto | Descrição |
-|---|---|
-| [DHZ.D3V](https://github.com/davigabriel-d3v/dhz.d3v) | Sistema de gestão de projetos, clientes, tarefas e entregas. |
-| [DHZ Business Hub](https://github.com/davigabriel-d3v/dhz-business-hub) | Projeto SaaS voltado à presença digital e gestão de negócios. |
-| [DHZ Radio Studio](https://github.com/davigabriel-d3v/dhz-radio-studio) | Plataforma em desenvolvimento para gestão e operação de rádios online. |
-| [Dev Skills Showcase](https://github.com/davigabriel-d3v/dev-skills-showcase) | Repositório de estudos e demonstrações de tecnologias. |
-
 ## 🎯 Objetivo
 
 Evoluir como desenvolvedor e transformar ideias em soluções digitais úteis, consistentes e bem construídas.
