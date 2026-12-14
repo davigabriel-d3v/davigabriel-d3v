@@ -18,6 +18,12 @@ Tenho interesse em transformar ideias em produtos digitais funcionais, com foco 
 
 Busco evoluir continuamente, explorando linguagens, frameworks e ferramentas para construir soluções úteis, organizadas e com boa experiência de uso.
 
+## 🔄 Tecnologias em movimento
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/davigabriel-d3v/davigabriel-d3v/main/assets/tech-carousel.svg" alt="Carrossel animado de linguagens e ferramentas" width="100%" />
+</div>
+
 ## 💻 Linguagens
 
 <p align="left">
