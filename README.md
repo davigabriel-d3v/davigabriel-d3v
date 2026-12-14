@@ -4,7 +4,7 @@
 
 ### Desenvolvedor Full Stack · SaaS · IA & Automação
 
-Construindo aplicações web, produtos digitais e soluções que resolvem problemas reais.
+Desenvolvimento de aplicações web, produtos digitais e soluções para negócios.
 
 [![GitHub](https://img.shields.io/badge/GitHub-davigabriel--d3v-181717?style=for-the-badge&logo=github)](https://github.com/davigabriel-d3v)
 
@@ -14,23 +14,41 @@ Construindo aplicações web, produtos digitais e soluções que resolvem proble
 
 ## 👨‍💻 Sobre mim
 
-Tenho interesse em transformar ideias em produtos digitais funcionais, com foco em desenvolvimento web, plataformas SaaS, sistemas de gestão, integrações e automação de processos.
+Tenho interesse em transformar ideias em produtos digitais funcionais, com foco em desenvolvimento Full Stack, plataformas SaaS, sistemas de gestão, integrações e automação de processos.
 
-Gosto de unir tecnologia, organização e experiência do usuário para criar soluções úteis para pessoas e negócios.
+Busco evoluir continuamente, explorando linguagens, frameworks e ferramentas para construir soluções úteis, organizadas e com boa experiência de uso.
 
-## 🧰 Tecnologias
-
-### Linguagens e desenvolvimento
+## 💻 Linguagens
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,java,mysql&perline=8" alt="HTML, CSS, JavaScript, TypeScript, Python, PHP, Java e MySQL" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,java,cs,cpp,c,go,ruby,sql&perline=7" alt="HTML, CSS, JavaScript, TypeScript, Python, PHP, Java, C Sharp, C++, C, Go, Ruby e SQL" />
 </p>
 
-### Ferramentas
+## 🧩 Frameworks e bibliotecas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="Git, GitHub e Visual Studio Code" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,svelte,nodejs,express,nestjs,django,flask,laravel,spring,tailwind,bootstrap,sass,vite&perline=8" alt="React, Next.js, Vue, Angular, Svelte, Node.js, Express, NestJS, Django, Flask, Laravel, Spring, Tailwind CSS, Bootstrap, Sass e Vite" />
 </p>
+
+## 🗄️ Bancos de dados e Backend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis,supabase,firebase,prisma&perline=8" alt="MySQL, PostgreSQL, MongoDB, SQLite, Redis, Supabase, Firebase e Prisma" />
+</p>
+
+## 🛠️ Ferramentas e desenvolvimento
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,docker,linux,bash,nginx,figma&perline=8" alt="Git, GitHub, GitLab, VS Code, Postman, Docker, Linux, Bash, Nginx e Figma" />
+</p>
+
+## ☁️ Cloud, deploy e infraestrutura
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vercel,netlify,aws,azure,gcp,cloudflare,kubernetes,githubactions&perline=8" alt="Vercel, Netlify, AWS, Azure, Google Cloud, Cloudflare, Kubernetes e GitHub Actions" />
+</p>
+
+<sub>As tecnologias e ferramentas exibidas representam meu ecossistema de interesse, estudos e desenvolvimento — não uma declaração de domínio avançado em todas elas.</sub>
 
 ## 🚀 Projetos em destaque
 
@@ -43,7 +61,7 @@ Gosto de unir tecnologia, organização e experiência do usuário para criar so
 
 ## 🎯 Objetivo
 
-Evoluir continuamente como desenvolvedor e criar soluções digitais que tenham utilidade, qualidade e impacto.
+Evoluir como desenvolvedor e transformar ideias em soluções digitais úteis, consistentes e bem construídas.
 
 ---
 
