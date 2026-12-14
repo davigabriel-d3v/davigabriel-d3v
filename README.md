@@ -18,14 +18,6 @@ Desenvolvedor Full Stack focado em transformar ideias em produtos digitais compl
 
 Mais do que colocar páginas no ar, meu objetivo é criar experiências digitais que engajam, resolvem problemas reais e geram resultado para o cliente. Utilizo desenvolvimento Full Stack aliado a processos modernos e ágeis para acelerar entregas sem abrir mão de qualidade visual, usabilidade e funcionalidade de ponta a ponta.
 
-## 🔄 Carrossel de tecnologias
-
-Logos de linguagens, frameworks e ferramentas deslizando continuamente da esquerda para a direita.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/davigabriel-d3v/davigabriel-d3v/main/assets/tech-carousel.svg" alt="Carrossel animado de linguagens e ferramentas" width="100%" />
-</div>
-
 ## 💻 Linguagens
 
 <p align="left">
