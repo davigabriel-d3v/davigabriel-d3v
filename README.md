@@ -18,34 +18,16 @@ Desenvolvedor Full Stack focado em transformar ideias em produtos digitais compl
 
 Mais do que colocar páginas no ar, meu objetivo é criar experiências digitais que engajam, resolvem problemas reais e geram resultado para o cliente. Utilizo desenvolvimento Full Stack aliado a processos modernos e ágeis para acelerar entregas sem abrir mão de qualidade visual, usabilidade e funcionalidade de ponta a ponta.
 
-## 💻 Linguagens
+## 🧰 Tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,java,cs,cpp,c,go,ruby,sql&perline=7" alt="HTML, CSS, JavaScript, TypeScript, Python, PHP, Java, C Sharp, C++, C, Go, Ruby e SQL" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php&perline=6" alt="HTML, CSS, JavaScript, TypeScript, Python e PHP" />
 </p>
 
-## 🧩 Frameworks e bibliotecas
+## ⚙️ Stack e ferramentas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,svelte,nodejs,express,nestjs,django,flask,laravel,spring,tailwind,bootstrap,sass,vite&perline=8" alt="React, Next.js, Vue, Angular, Svelte, Node.js, Express, NestJS, Django, Flask, Laravel, Spring, Tailwind CSS, Bootstrap, Sass e Vite" />
-</p>
-
-## 🗄️ Bancos de dados e Backend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis,supabase,firebase,prisma&perline=8" alt="MySQL, PostgreSQL, MongoDB, SQLite, Redis, Supabase, Firebase e Prisma" />
-</p>
-
-## 🛠️ Ferramentas e desenvolvimento
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,docker,linux,bash,nginx,figma&perline=8" alt="Git, GitHub, GitLab, VS Code, Postman, Docker, Linux, Bash, Nginx e Figma" />
-</p>
-
-## ☁️ Cloud, deploy e infraestrutura
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vercel,netlify,aws,azure,gcp,cloudflare,kubernetes,githubactions&perline=8" alt="Vercel, Netlify, AWS, Azure, Google Cloud, Cloudflare, Kubernetes e GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,laravel,mysql,postgres,supabase,git,github,docker,figma&perline=6" alt="React, Next.js, Node.js, Express, Laravel, MySQL, PostgreSQL, Supabase, Git, GitHub, Docker e Figma" />
 </p>
 
 <sub>As tecnologias e ferramentas exibidas representam meu ecossistema de interesse, estudos e desenvolvimento — não uma declaração de domínio avançado em todas elas.</sub>
